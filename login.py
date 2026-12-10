@@ -9,10 +9,12 @@ import pymysql
 cgitb.enable()
 
 con = pymysql.connect(
-    host="localhost",
-    user="root",
-    password="",
-    database="theatre"
+    host="gateway01.ap-southeast-1.prod.aws.tidbcloud.com",
+    port=4000,
+    user="2dB7XNUtMN68E8N.root",
+    password="YOUR_TIDB_PASSWORD",
+    database="theatre_booking",
+    ssl={"ca": "YOUR_CA_CERT_PATH"}
 )
 
 cur = con.cursor()
