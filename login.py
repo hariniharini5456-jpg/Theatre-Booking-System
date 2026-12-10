@@ -399,10 +399,3 @@ if login is not None:
         window.location.href = 'login.py';
         </script>
         """)
-
-    print("""
-       <script>
-       alert('Admin Login Successful');
-       window.location.href = 'admin_dashboard.py';
-       </script>
-       """)
