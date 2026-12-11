@@ -43,9 +43,10 @@ def login():
 
         if role == "user":
             cur.execute(
-                "SELECT user_id FROM userlogin WHERE email=%s AND password=%s",
+                "SELECT user_id FROM userlogin WHERE email=%s AND password_hash=%s",
                 (email, password)
             )
+
         else:
             cur.execute(
                 "SELECT seller_id FROM seller WHERE email=%s AND password=%s",
